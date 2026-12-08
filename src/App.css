@@ -56,6 +56,14 @@
   }
 }
 
+.banner-image {
+  width: min(720px, calc(100% - 32px));
+  height: auto;
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+  object-fit: cover;
+}
+
 #center {
   display: flex;
   flex-direction: column;
